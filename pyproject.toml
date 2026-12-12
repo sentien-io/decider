@@ -13,6 +13,8 @@ dependencies = ["torch>=2.6,<3", "transformers>=5.24.1,<6", "huggingface-hub>=1.
 
 [project.urls]
 Repository = "https://github.com/sentien-io/decider"
+Demo = "https://www.sentien.io/decider"
+Models = "https://huggingface.co/collections/SentienIO/decider-6b1ccad65b9fb3c9ec415ce5"
 Small = "https://huggingface.co/SentienIO/decider-small"
 Medium = "https://huggingface.co/SentienIO/decider-medium"
 

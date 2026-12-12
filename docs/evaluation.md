@@ -1,5 +1,7 @@
 # Decider evaluation
 
+[Try the demo](https://www.sentien.io/decider) · [Hugging Face collection](https://huggingface.co/collections/SentienIO/decider-6b1ccad65b9fb3c9ec415ce5)
+
 ## Training and calibration
 
 Decider Small started from the six-layer RoBERTa cross-encoder `cross-encoder/nli-MiniLM2-L6-H768`. Decider Medium started from a project NLI checkpoint derived from `tasksource/ModernBERT-base-nli`. Both used 114,455 evidence and statement pairs with soft three-way targets. Each full epoch added 49,052 draws from a pool of 42,660 replay examples. [Small base](https://huggingface.co/cross-encoder/nli-MiniLM2-L6-H768) · [Medium base](https://huggingface.co/tasksource/ModernBERT-base-nli)
@@ -16,7 +18,7 @@ Small was selected at epoch 5.5 (step 56,210) and Medium at epoch 3.5 (step 35,7
 | Kev 4B r10 | 59.68% | 67.52% | — |
 | Laya | 55.75% | 48.82% | — |
 
-Bold marks the higher score between the two Decider variants. Jev, Kev and Laya scores come from the pinned leaderboard. Dashes indicate unavailable full-split results. HoVer and RAGTruth are two public Decision Index components. The full Index also requires private evaluations. [Leaderboard snapshot](https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/ef514b2341041e31d20ac0515271d5b3582b3022/data/index.json) · [Scorer](https://github.com/apolinario/decision-index/tree/25c6ec7b6b5f44a216c63c3a700de3a9c6d6699d)
+Bold marks the higher score between the two Decider variants. Jev, Kev and Laya scores come from the pinned leaderboard. The leaderboard does not include SciTail. We have no comparable full-test scores for those models; the separate Jev check covered only 600 pairs. HoVer and RAGTruth are two public Decision Index components. The full Index also requires private evaluations. [Leaderboard snapshot](https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/ef514b2341041e31d20ac0515271d5b3582b3022/data/index.json) · [Scorer](https://github.com/apolinario/decision-index/tree/25c6ec7b6b5f44a216c63c3a700de3a9c6d6699d)
 
 We scored the frozen GPU BF16 predictions with the pinned scorer. HoVer uses all 4,000 development claims and annotated Wikipedia titles and introductions in first-mention order. Support requires `P(supported) >= 0.5`. RAGTruth uses all 2,700 test responses with the generation prompt as evidence. A response counts as hallucinated when `1 - P(supported) >= 0.5`. Of 943 positives, Small caught 737 and Medium caught 511. [HoVer split](https://github.com/hover-nlp/hover/tree/39b84697f196308f398a251a7aea9b82ae0f0562) · [RAGTruth split](https://github.com/ParticleMedia/RAGTruth/tree/c103204b9ce28d6bbad859304bf30de72b8ed8fe)
 
