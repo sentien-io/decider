@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="324" viewBox="0 0 960 324" role="img" aria-labelledby="title">
+  <title id="title">One return policy paired with three claims and their highest-scoring labels from Decider Small</title>
+  <rect width="960" height="324" rx="18" fill="#F5F5F5"/>
+  <g font-family="Inter,Arial,sans-serif" fill="#2F2F29">
+    <g font-size="15" font-weight="700" letter-spacing="1.6" fill="#273F4F"><text x="28" y="38">EVIDENCE</text><text x="339" y="38">CLAIM</text><text x="730" y="38">DECIDER SMALL</text></g>
+    <g fill="#fff" stroke="#cfdae7" stroke-width="1.5">
+      <rect x="26" y="60" width="259" height="235" rx="12"/>
+      <rect x="337" y="60" width="337" height="67" rx="10"/><rect x="337" y="144" width="337" height="67" rx="10"/><rect x="337" y="228" width="337" height="67" rx="10"/>
+    </g>
+    <g stroke="#6FA1B0" stroke-width="1.8" fill="none"><path d="M285 177H332 M311 177V101Q311 94 318 94H332 M311 177V254Q311 261 318 261H332 M674 94H719 M674 177H719 M674 261H719"/></g>
+    <path d="M326 89l8 5-8 5z M326 172l8 5-8 5z M326 256l8 5-8 5z M713 89l8 5-8 5z M713 172l8 5-8 5z M713 256l8 5-8 5z" fill="#6FA1B0"/>
+    <text x="46" y="99" font-size="20" font-weight="700">Return policy</text>
+    <g font-size="17"><text x="46" y="136">Unopened items can be<tspan x="46" dy="25">returned within 30 days</tspan><tspan x="46" dy="25">of delivery.</tspan><tspan x="46" dy="40">Final sale items cannot</tspan><tspan x="46" dy="25">be returned.</tspan></text>
+      <text x="354" y="88">Customers can return unopened<tspan x="354" dy="23">items within 30 days.</tspan></text>
+      <text x="354" y="171">Final sale items are eligible<tspan x="354" dy="23">for returns.</tspan></text>
+      <text x="354" y="268">Returns require a receipt.</text></g>
+    <rect x="726" y="60" width="208" height="67" rx="10" fill="#dcecf0"/><rect x="726" y="144" width="208" height="67" rx="10" fill="#F5E9CD"/><rect x="726" y="228" width="208" height="67" rx="10" fill="#e6e7e8"/>
+    <g font-size="16" font-weight="700" text-anchor="middle"><text x="830" y="88" fill="#273F4F">Supported<tspan x="830" dy="23" font-size="16">99.8%</tspan></text><text x="830" y="172" fill="#2F2F29">Contradicted<tspan x="830" dy="23" font-size="16">99.9%</tspan></text><text x="830" y="256" fill="#374151">Insufficient evidence<tspan x="830" dy="23" font-size="16">99.8%</tspan></text></g>
+  </g>
+</svg>

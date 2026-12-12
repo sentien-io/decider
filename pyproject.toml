@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sentien-decider"
-version = "0.2.0"
+version = "0.3.0"
 description = "Score whether a statement is supported by supplied evidence."
 readme = "README.md"
 requires-python = ">=3.11"
@@ -13,7 +13,8 @@ dependencies = ["torch>=2.6,<3", "transformers>=5.24.1,<6", "huggingface-hub>=1.
 
 [project.urls]
 Repository = "https://github.com/sentien-io/decider"
-Weights = "https://huggingface.co/SentienIO/decider"
+Small = "https://huggingface.co/SentienIO/decider-small"
+Medium = "https://huggingface.co/SentienIO/decider-medium"
 
 [tool.setuptools.packages.find]
 where = ["src"]

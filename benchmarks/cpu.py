@@ -12,7 +12,7 @@ from sentien_decider import Decider
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model-dir", help="Optional local release snapshot")
-    parser.add_argument("--variant", choices=["default", "modernbert"], default="default")
+    parser.add_argument("--variant", choices=["small", "medium", "default", "modernbert"], default="small")
     args = parser.parse_args()
     torch.set_num_threads(4)
     torch.set_num_interop_threads(1)

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 164" width="960" height="164" role="img" aria-labelledby="title">
+  <title id="title">Decider by Sentien&#8482;</title>
+  <rect width="960" height="164" rx="18" fill="#273F4F"/>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M50 61V39H82A43 43 0 0 1 82 125H50V102" stroke="#FFFFFF" stroke-width="13"/>
+    <path d="M38 78L62 96L99 60" stroke="#F5E9CD" stroke-width="13"/>
+    <g stroke="#6FA1B0" stroke-width="2">
+      <path d="M556 40H621C662 40 644 82 685 82H776 M539 82H685 M585 124H621C662 124 644 82 685 82 M737 82C776 82 764 40 802 40H893 M737 82C776 82 764 124 802 124H893"/>
+      <path d="M539 82H737C776 82 764 40 802 40H893" stroke="#F5E9CD" stroke-width="3"/>
+    </g>
+    <path d="M684 82L706 60L728 82L706 104Z" fill="#273F4F" stroke="#F5E9CD" stroke-width="3"/>
+    <path d="M698 82L704 88L715 76" stroke="#F5E9CD" stroke-width="3"/>
+  </g>
+  <g fill="#6FA1B0"><circle cx="556" cy="40" r="5"/><circle cx="585" cy="124" r="5"/><circle cx="893" cy="124" r="5"/><circle cx="776" cy="82" r="5"/></g>
+  <g fill="#F5E9CD"><circle cx="539" cy="82" r="6"/><circle cx="893" cy="40" r="7"/></g>
+  <text x="159" y="96" font-family="Raleway,Arial,sans-serif" font-size="70" font-weight="900" letter-spacing="-3" fill="#FFFFFF">Decider</text>
+  <text x="163" y="136" font-family="Inter,Arial,sans-serif" font-size="15" fill="#F5E9CD">by Sentien&#8482;</text>
+</svg>
