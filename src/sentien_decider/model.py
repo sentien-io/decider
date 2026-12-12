@@ -17,13 +17,19 @@ class Decision:
 
 
 class Decider:
-    """Load the v0.1 release once and reuse it for successive decisions."""
+    """Load a Decider checkpoint once and reuse it for successive decisions."""
 
-    def __init__(self, model_dir=None, *, device="cpu"):
+    def __init__(self, model_dir=None, *, device="cpu", variant="default"):
+        repositories = {
+            "default": "SentienIO/decider",
+            "modernbert": "SentienIO/decider-modernbert",
+        }
+        if variant not in repositories:
+            raise ValueError("variant must be 'default' or 'modernbert'.")
         if model_dir is None:
             model_dir = snapshot_download(
-                "SentienIO/decider",
-                revision="v0.1",
+                repositories[variant],
+                revision="v0.2",
                 allow_patterns=[
                     "config.json", "model.safetensors", "tokenizer.json",
                     "tokenizer_config.json", "thresholds.json",

@@ -12,17 +12,20 @@ from sentien_decider import Decider
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model-dir", help="Optional local release snapshot")
+    parser.add_argument("--variant", choices=["default", "modernbert"], default="default")
     args = parser.parse_args()
     torch.set_num_threads(4)
     torch.set_num_interop_threads(1)
-    classifier = Decider(args.model_dir)
+    classifier = Decider(args.model_dir, variant=args.variant)
     statement = "The museum is closed on Monday."
     sentence = "The town museum is closed every Monday and opens at noon on Tuesday. "
     print("PyTorch", torch.__version__)
-    for repetitions in (1, 8, 24):
+    limit = classifier.model.config.decision_max_length
+    repetitions_list = (1, 8, 40) if limit == 256 else (1, 8, 17, 40)
+    for repetitions in repetitions_list:
         evidence = sentence * repetitions
         tokens = classifier.tokenizer(
-            evidence, statement, truncation="only_first", max_length=256
+            evidence, statement, truncation="only_first", max_length=limit
         )["input_ids"]
         for _ in range(20):
             classifier.predict(evidence, statement)

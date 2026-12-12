@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sentien-decider"
-version = "0.1.0"
+version = "0.2.0"
 description = "Score whether a statement is supported by supplied evidence."
 readme = "README.md"
 requires-python = ">=3.11"

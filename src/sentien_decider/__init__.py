@@ -1,4 +1,4 @@
-"""Evidence-grounded decisions with Decider v0.1."""
+"""Evidence-grounded decisions with Decider."""
 
 from .model import Decider, Decision
 
