@@ -14,9 +14,9 @@ tags:
 
 ![Decider by Sentien™](https://huggingface.co/SentienIO/decider-small/resolve/v0.3/assets/decider.png)
 
-[Try the demo](https://www.sentien.io/decider) · [Hugging Face collection](https://huggingface.co/collections/SentienIO/decider-6b1ccad65b9fb3c9ec415ce5) · [GitHub](https://github.com/sentien-io/decider)
+[Try the demo](https://www.sentien.io/decider) · [Hugging Face collection](https://huggingface.co/collections/SentienIO/decider-6b1ccad65b9fb3c9ec415ce5) · [GitHub](https://github.com/sentien-io/decider) · [Apache 2.0](https://github.com/sentien-io/decider/blob/main/LICENSE)
 
-**Does the evidence support the claim?** Decider checks an English statement against text you supply. Use it to flag a chatbot answer that contradicts a policy or adds a detail the policy never mentions.
+**Decider** checks an English statement against text you supply. Use it to flag a chatbot answer that contradicts a policy or adds a detail the policy never mentions.
 
 Decider Small is based on [MiniLM2 NLI](https://huggingface.co/cross-encoder/nli-MiniLM2-L6-H768) and fine-tuned on 114,455 pairs plus replay data. The **256-token** limit covers both inputs. Long passages may lose evidence.
 

@@ -2,7 +2,7 @@
 
 ## Check one claim
 
-[Try the demo](https://www.sentien.io/decider) · [Hugging Face collection](https://huggingface.co/collections/SentienIO/decider-6b1ccad65b9fb3c9ec415ce5)
+[Try the demo](https://www.sentien.io/decider) · [Hugging Face collection](https://huggingface.co/collections/SentienIO/decider-6b1ccad65b9fb3c9ec415ce5) · [Apache 2.0](https://github.com/sentien-io/decider/blob/main/LICENSE)
 
 Install from GitHub with Python 3.11+.
 

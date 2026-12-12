@@ -1,8 +1,8 @@
 ![Decider by Sentien™](docs/assets/decider.png)
 
-**Does the evidence support the claim?** Decider checks an English statement against text you supply. Use it to flag a chatbot answer that contradicts a policy or adds a detail the policy never mentions.
+**Decider** checks an English statement against text you supply. Use it to flag a chatbot answer that contradicts a policy or adds a detail the policy never mentions.
 
-[Try the demo](https://www.sentien.io/decider) · [Hugging Face collection](https://huggingface.co/collections/SentienIO/decider-6b1ccad65b9fb3c9ec415ce5)
+[Try the demo](https://www.sentien.io/decider) · [Hugging Face collection](https://huggingface.co/collections/SentienIO/decider-6b1ccad65b9fb3c9ec415ce5) · [Apache 2.0](https://github.com/sentien-io/decider/blob/main/LICENSE)
 
 | Model | Base | Pair limit | Best for |
 |---|---|---:|---|
@@ -36,4 +36,4 @@ for claim, result in zip(claims, results):
 
 **Not supported doesn’t always mean false.** The policy rules out final-sale returns but says nothing about receipts. Check `p_contradicted` and `p_insufficient` to tell the difference. Long inputs may lose evidence.
 
-[Python & Jev-style examples](examples/claims.py) · [API guide](docs/usage.md) · [Benchmarks & training](docs/evaluation.md) · [Apache 2.0](LICENSE)
+[Python & Jev-style examples](examples/claims.py) · [API guide](docs/usage.md) · [Benchmarks & training](docs/evaluation.md)
